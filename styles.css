@@ -1,58 +1,54 @@
 body {
-    margin: 0;                  /* Sayfanın kenarındaki boşlukları sıfırlar */
-    height: 100vh;              /* Sayfa boyunu bilgisayar ekranının boyuna eşitler */
-    display: flex;              /* Esnek kutu (Flexbox) modunu açar */
-    flex-direction: column;     /* Butonları yukarıdan aşağıya (sütun gibi) dizer */
-    justify-content: center;    /* Butonları dikeyde tam ortalar */
-    align-items: center;        /* Butonları yatayda tam ortalar */
-    gap: 20px;                  /* Butonların arasına boşluk bırakır (0px yaparsan yapışırlar) */
-    background-color: #000000;  /* Sayfa arka planını siyah yapar */
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background-color: #000000;
 }
 h1 {
     color: #ff5100;
 }
 .benim-butonum {
-    font-size: 40px;            /* 79px ekrana çok büyük gelebilir, 40px ile test edelim */
-    padding: 20px 40px;         /* Butonun içindeki boşluğu artırarak butonu büyütür */
-    cursor: pointer;            /* Fare üzerine geldiğinde el işareti çıkmasını sağlar */
-    text-decoration: none;      /* Linklerin altındaki çizgiyi siler */
-    text-align: center;         /* Yazıyı butonun içinde ortalar */
-    border-radius: 12px;        /* Buton köşelerini yuvarlar */
-    width: 400px;               /* Tüm butonların genişliğini eşit yapar */
-    transition: 0.3s;           /* Efektlerin yumuşak geçişini sağlar */
+    font-size: 40px;
+    padding: 20px 40px;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 12px;
+    width: 400px;
+    transition: 0.3s;
 }
 
-/* BUTONLARIN GÖRÜNÜŞ RENKLERİ */
 .instagram-btn {
-    background-color: #00a2ff;  /* Arka plan rengi */
-    color: white;               /* Yazı rengi */
+    background-color: #00a2ff;
+    color: white;
 }
 
 .YouTube-ytb {
-    background-color: #1aa157;  /* Arka plan rengi */
-    color: white;               /* Yazı rengi */
+    background-color: #1aa157;
+    color: white;
 }
 
 .github-hub {
-    background-color: bisque;   /* Arka plan rengi */
-    color: black;               /* Yazı rengi */
+    background-color: bisque;
+    color: black;
 }
 
-/* ÜZERİNE GELİNDİĞİNDE (HOVER) EFEKTLERİ */
 .benim-butonum:hover {
-    transform: scale(1.05);     /* Üzerine gelinen her butonu hafifçe büyütür */
+    transform: scale(1.05);
 }
 
 .YouTube-ytb:hover {
-    background-color: #147a42;  /* Yeşili biraz daha koyulaştırır */
+    background-color: #147a42;
 }
 
 .instagram-btn:hover {
-    background-color: #0085d4;  /* Maviyi biraz daha koyulaştırır */
+    background-color: #0085d4;
 }
 
 .github-hub:hover {
-    background-color: #e6c29e;  /* Bisque rengini biraz daha koyulaştırır */
+    background-color: #e6c29e;
 }
-
-
